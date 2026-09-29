@@ -58,7 +58,6 @@ vim.opt.sidescrolloff = 5 -- minimal number of screen columns to keep to left an
 
 
 -- ----- Performance ----------------------------------------------------------
-vim.opt.lazyredraw = true                     -- avoid redrawing when executing macros and other cmds
 vim.opt.synmaxcol = 100                       -- Don't highlight anything longer than 200 chars
 
 vim.cmd [[let did_install_default_menus = 1]] -- Don't load gvim menu stuff

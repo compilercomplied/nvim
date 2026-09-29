@@ -49,7 +49,9 @@ return require('packer').startup(function(use)
 	-- Git wrapper
 	use { 'tpope/vim-fugitive' }
 	-- Better git diffs
-	use { 'sindrets/diffview.nvim' }
+	use { 'dlyongemallo/diffview.nvim',
+		config = function() require('plugins.diffview') end
+	}
 
 
 	--- Utils -------------------------------------------------------------------
